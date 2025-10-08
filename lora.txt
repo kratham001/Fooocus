@@ -1,0 +1,5 @@
+https://civitai.com/api/download/models/842366?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a sd_hentai.safetensor
+https://civitai.com/api/download/models/1860785?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a xray.safetensor
+https://civitai.com/api/download/models/1630029?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a door_nsfw.safetensor
+https://civitai.com/api/download/models/263419?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a sd_ntrman.safetensor
+https://civitai.com/api/download/models/1453075?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a finger.safetensor
