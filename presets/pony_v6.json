@@ -34,11 +34,11 @@
     "default_sample_sharpness": 2.0,
     "default_sampler": "dpmpp_2m_sde_gpu",
     "default_scheduler": "karras",
-    "default_performance": "Speed",
+    "default_performance": "Lightning",
     "default_prompt": "",
     "default_prompt_negative": "",
     "default_styles": [
-        "Fooocus Pony"
+        ""
     ],
     "default_aspect_ratio": "896*1152",
     "default_overwrite_step": -1,
@@ -47,7 +47,11 @@
         "ponyDiffusionV6XL.safetensors": "https://civitai.com/api/download/models/290640?type=Model&format=SafeTensor&size=pruned&fp=fp16&token=f5b5adb00582726bb35ba66190d09e2a"
     },
     "embeddings_downloads": {},
-    "lora_downloads": {},
+    "lora_downloads": { "grabbing_breasts": "https://civitai.com/api/download/models/705069?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a",
+                        "Nakatori_style": "https://civitai.com/api/download/models/874918?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a",
+                        "hinata": "https://civitai.com/api/download/models/894292?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a",
+                        "titfuck": "https://civitai.com/api/download/models/1137672?type=Model&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a",
+    },
     "vae_downloads": {
         "ponyDiffusionV6XL_vae.safetensors": "https://civitai.com/api/download/models/290640?type=VAE&format=SafeTensor&token=f5b5adb00582726bb35ba66190d09e2a"
     }
